@@ -1,33 +1,21 @@
 Welcome to the Gaithersburg City Address Report wiki!
 
-Notes:
-RELEASE TODO
+## RELEASE TODO
 * test ImportRecord
 * update version number in XLSM
 * ensure APIKey is not exposed
 * send latest version with APIKey pasted in
 * make a copy on google drive
 
-TODO:
+## TODO:
 * add expense percentage formulas
 * merge zip code columns
 
-EXTRA TODO?
-* rewrite to sort columns by alphabetical order?
-* report errors in extra addresses
-* add extra addresses to difficult addresses/test case
-* Ask for corrected files, program in corrections
-* Quarters can be its own Class for RecordTuple and RxRecord and Record computeTotal fns
-* review all NOTE/TODO comments
-
-README extras?:
-* google cloud console set api limit
-* autocorrected doesn't show corrected cities but it will show corrected zip codes, which should account for same address different city like 15119 Frederick Rd
-
-FAILING TESTS/ERRATA
-Run TestFormatAddress, TestIsAutocorrected, TestMergeRecord, and TestVisitJson, then fail TextRxRecord due to compile error and run TestAllAddresses
-Tests failing after COM exception (so probably not the source of the bug?) testCounty, testHandcorrected, testSort, testOverwrite
-2nd time: Tests failing after COM exception: testCountyTotals, testHandcorrected, testOverwrite, testSort, testUserMove
+## FAILING TESTS/ERRATA
+Rubberduck runs tests in random order I believe so when tests are run in a certain order they fail with COM exception due to a bug in one of the test setup/cleanup code I think.
+Hard to reproduce:
+* The following tests failed after COM exception so the bug is probably not in these tests: testCounty, testHandcorrected, testSort, testOverwrite, testUserMove
+* Run TestFormatAddress, TestIsAutocorrected, TestMergeRecord, and TestVisitJson, then run and fail TextRxRecord due to compile error and run TestAllAddresses. Resulted in COM exception
 
 Rare error on parsing Google validation output:
 {"result":{
@@ -87,12 +75,24 @@ Rare error on parsing Google validation output:
 				"componentType":"postal_code"
 
 
-v3 Runtime measurements
+## v3 Runtime measurements
 * < 7 minutes for adding 7200 records
 * validating 900 addresses in 4 minutes
 * $57 / 3100 records for Google Address Validation API
 
-POTENTIAL REWRITES/REFACTORS
+## POTENTIAL REWRITES/REFACTORS
+EXTRA TODO?
+* rewrite to sort columns by alphabetical order?
+* report errors in extra addresses
+* add extra addresses to difficult addresses/test case
+* Ask for corrected files, program in corrections
+* Quarters can be its own Class for RecordTuple and RxRecord and Record computeTotal fns
+* review all NOTE/TODO comments
+
+README extras?:
+* google cloud console set api limit
+* autocorrected doesn't show corrected cities but it will show corrected zip codes, which should account for same address different city like 15119 Frederick Rd
+
 Using Google Docs TODO:
 * From Diane data estimate: 35000 visits/year * 20 data cells = 7% of 10 million
 * Tab for pasting all visit data, all Rx data
