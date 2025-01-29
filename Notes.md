@@ -9,6 +9,7 @@ Welcome to the Gaithersburg City Address Report wiki!
 
 ## TODO:
 * add expense percentage formulas
+* 5000 record limit/month
 * merge zip code columns
 
 ## FAILING TESTS/ERRATA
@@ -78,6 +79,8 @@ Rare error on parsing Google validation output:
 ## v3 Runtime measurements
 * < 7 minutes for adding 7200 records
 * validating 900 addresses in 4 minutes
+* 5000 record limit/month. Using Address Validation Request under Places Pro
+* Gaithersburg HELP uses about 400 addresses/month, Seneca Creek about 900 addresses/month
 * $57 / 3100 records for Google Address Validation API
 
 ## POTENTIAL REWRITES/REFACTORS
