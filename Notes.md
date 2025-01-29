@@ -79,7 +79,7 @@ Rare error on parsing Google validation output:
 ## v3 Runtime measurements
 * < 7 minutes for adding 7200 records
 * validating 900 addresses in 4 minutes
-* 5000 record limit/month. Using Address Validation Request under Places Pro
+* 5000 record limit/month, see [monthly charges](https://developers.google.com/maps/billing-and-pricing/faq?utm_medium=MSA&utm_source=Customer_MSA&utm_campaign=Jan_25&utm_content=FAQ&utm_term=Reminder#monthly-credit). Using Address Validation Request under Places Pro
 * Gaithersburg HELP uses about 400 addresses/month, Seneca Creek about 900 addresses/month
 * $57 / 3100 records for Google Address Validation API
 
