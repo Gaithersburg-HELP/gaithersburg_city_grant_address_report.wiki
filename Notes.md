@@ -9,6 +9,7 @@ Welcome to the Gaithersburg City Address Report wiki!
 
 ## TODO:
 * add expense percentage formulas
+* document RX name duplication fixes
 * 5000 record limit/month
 * merge zip code columns
 
