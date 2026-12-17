@@ -7,12 +7,6 @@ Welcome to the Gaithersburg City Address Report wiki!
 * send latest version with APIKey pasted in
 * make a copy on google drive
 
-## TODO:
-* add expense percentage formulas
-* document RX name duplication fixes
-* 5000 record limit/month
-* merge zip code columns
-
 ## FAILING TESTS/ERRATA
 Rubberduck runs tests in random order I believe so when tests are run in a certain order they fail with COM exception due to a bug in one of the test setup/cleanup code I think.
 Hard to reproduce:
@@ -76,7 +70,6 @@ Rare error on parsing Google validation output:
 				},
 				"componentType":"postal_code"
 
-
 ## v3 Runtime measurements
 * < 7 minutes for adding 7200 records
 * validating 900 addresses in 4 minutes
@@ -84,18 +77,7 @@ Rare error on parsing Google validation output:
 * Gaithersburg HELP uses about 400 addresses/month, Seneca Creek about 900 addresses/month
 * $57 / 3100 records for Google Address Validation API
 
-## POTENTIAL REWRITES/REFACTORS
-EXTRA TODO?
-* rewrite to sort columns by alphabetical order?
-* report errors in extra addresses
-* add extra addresses to difficult addresses/test case
-* Ask for corrected files, program in corrections
-* Quarters can be its own Class for RecordTuple and RxRecord and Record computeTotal fns
-* review all NOTE/TODO comments
-
-README extras?:
-* google cloud console set api limit
-* autocorrected doesn't show corrected cities but it will show corrected zip codes, which should account for same address different city like 15119 Frederick Rd
+## OLD REFACTOR BRAINSTORMING (for historical purposes, not important)
 
 Using Google Docs TODO:
 * From Diane data estimate: 35000 visits/year * 20 data cells = 7% of 10 million
